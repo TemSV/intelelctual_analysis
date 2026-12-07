@@ -1,0 +1,84 @@
+:root { --ink: #28333b; --muted: #65717b; --risk: #b7353f; --line: #e5e8eb; }
+* { box-sizing: border-box; }
+body { background: #fff !important; color: var(--ink); font-family: 'Segoe UI', Arial, sans-serif; }
+.dashboard { max-width: 1540px; margin: auto; padding: 22px 30px 12px; }
+.dashboard-header { align-items: center; padding-bottom: 16px; gap: 20px !important; }
+.dashboard-title { display: block; font-size: 25px; font-weight: 650; letter-spacing: -.02em; }
+.dataset-stamp { text-align: right; }
+.stamp-model { display: block; font-size: 13px; font-weight: 600; }
+.stamp-period { display: block; font-size: 12px; color: var(--muted); margin-top: 4px; }
+.dashboard-workspace { align-items: start; gap: 28px !important; }
+.dashboard-workspace > *, .chart-row > *, .context-filters > *, .analysis-area { min-width: 0; }
+.decision-rail { border-right: 1px solid var(--line); padding: 4px 24px 12px 0; }
+.hero-label { display: block; font-size: 15px; line-height: 1.5; }
+.hero-value { display: block; font-size: 62px; font-weight: 650; letter-spacing: -.045em; line-height: 1.2; margin: 8px 0; font-variant-numeric: tabular-nums; }
+.risk { color: var(--risk); }
+.hero-denominator { display: block; font-size: 14px; line-height: 1.6; }
+.hero-high { display: block; font-size: 12px; color: var(--muted); line-height: 1.6; margin-top: 8px; }
+.decision-action { display: block; font-size: 17px; font-weight: 600; line-height: 1.45; margin-top: 22px; }
+.decision-detail { display: block; font-size: 14px; line-height: 1.65; color: var(--muted); margin-top: 8px; }
+.support-stat { margin-top: 24px; }
+.support-value { display: block; font-size: 29px; font-weight: 600; line-height: 1.25; font-variant-numeric: tabular-nums; }
+.support-label { display: block; font-size: 14px; margin-top: 4px; }
+.support-note { display: block; font-size: 12px; color: var(--muted); line-height: 1.65; margin-top: 5px; }
+.threshold-context { margin-top: 24px; }
+.threshold-label { display: block; font-size: 14px; font-weight: 600; }
+.threshold-control { margin-top: 6px; }
+.threshold-control .taipy-slider { width: 100%; max-width: 100%; min-width: 0; }
+.threshold-control .MuiSlider-root { color: var(--ink); max-width: 100%; }
+.context-filters { gap: 18px !important; align-items: center; }
+.context-filters .MuiFormControl-root, .context-filters .MuiInputBase-root { width: 100%; font-size: 14px; }
+.context-filters .MuiInputLabel-root { font-size: 14px; }
+.context-filters .MuiChip-root { max-width: 170px; font-size: 12px; }
+.severity-filter.is-empty .MuiSelect-select::after { content: 'Не указано'; color: var(--ink); }
+.plain-button { font-size: 13px !important; text-transform: none !important; color: var(--ink) !important; border: 1px solid #cbd2d8 !important; background: transparent !important; box-shadow: none !important; border-radius: 3px !important; }
+.data-note { display: block; font-size: 12px; color: var(--muted); line-height: 1.6; margin-top: 10px; }
+.coverage-note { display: block; font-size: 12px; color: var(--muted); line-height: 1.6; margin-top: 2px; }
+.coverage-note:empty { display: none; }
+.view-switch { margin: 15px 0 18px; }
+.view-switch .MuiButtonBase-root { font-size: 14px; text-transform: none; padding: 7px 14px; border: none !important; border-radius: 0 !important; background: transparent !important; color: var(--muted); }
+.view-switch .Mui-selected { border-bottom: 2px solid var(--ink) !important; color: var(--ink) !important; font-weight: 600; }
+.chart-row { gap: 26px !important; align-items: start; }
+.second-row { margin-top: 20px; }
+.chart-panel { min-width: 0; }
+.panel-title { display: block; font-size: 16px; font-weight: 600; line-height: 1.4; margin-bottom: 5px; }
+.panel-note { display: block; font-size: 12px; line-height: 1.6; color: var(--muted); margin-top: 5px; }
+.taipy-chart { width: 100%; min-width: 0; border: 0 !important; box-shadow: none !important; }
+.mode-title { display: block; font-size: 18px; font-weight: 600; margin-bottom: 7px; }
+.mode-summary { display: block; font-size: 14px; line-height: 1.7; }
+.mode-comparison { display: block; font-size: 13px; color: var(--muted); line-height: 1.6; margin: 4px 0 20px; }
+.quality-row { margin-top: 24px; }
+.table-title { display: block; font-size: 15px; font-weight: 600; margin: 20px 0 9px; }
+.scenario-table .MuiPaper-root { box-shadow: none !important; border-radius: 0 !important; }
+.scenario-table th { background: #f3f5f6; color: var(--ink); font-size: 13px; }
+.scenario-table td { font-size: 13px; padding: 9px 12px; }
+.scenario-table td:nth-child(n+2), .scenario-table th:nth-child(n+2) { text-align: right; font-variant-numeric: tabular-nums; }
+.scenario-table { overflow-x: auto; max-width: 100%; }
+.methodology { margin-top: 16px; box-shadow: none !important; border-top: 1px solid var(--line); }
+.methodology .MuiAccordion-root, .methodology.MuiAccordion-root { box-shadow: none !important; background: transparent; }
+.methodology .MuiAccordionSummary-root { min-height: 40px; padding: 0; font-size: 13px; color: var(--muted); }
+.methodology .MuiAccordionDetails-root { padding: 0 0 12px; }
+.method-text { display: block; font-size: 13px; line-height: 1.7; color: var(--muted); }
+.dashboard-footnote { display: block; font-size: 12px; line-height: 1.6; color: var(--muted); margin-top: 7px; }
+@media (max-width: 1150px) {
+ .dashboard { padding: 20px; }
+ .dashboard-workspace { grid-template-columns: 215px minmax(0, 1fr) !important; gap: 22px !important; }
+ .chart-row { grid-template-columns: 1fr !important; gap: 24px !important; }
+ .hero-value { font-size: 54px; }
+}
+@media (max-width: 700px) {
+ .dashboard { padding: 18px 14px; }
+ .dashboard-header, .dashboard-workspace { grid-template-columns: 1fr !important; }
+ .dataset-stamp { text-align: left; }
+ .dashboard-header { gap: 8px !important; }
+ .dashboard-title { font-size: 23px; }
+ .decision-rail { border: 0; padding: 0 0 18px; }
+ .hero-value { font-size: 56px; }
+ .support-stat { display: inline-block; vertical-align: top; width: 48%; padding-right: 10px; }
+ .support-value { font-size: 25px; }
+ .decision-action { margin-top: 14px; }
+ .threshold-context { margin-top: 16px; }
+ .context-filters { grid-template-columns: 1fr 1fr !important; gap: 15px !important; }
+ .context-filters > :last-child { grid-column: 1 / -1; }
+ .view-switch { margin-top: 14px; }
+}
