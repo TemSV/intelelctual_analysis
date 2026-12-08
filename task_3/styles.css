@@ -1,0 +1,78 @@
+.shap-dashboard {
+    --shap-ink: #26333d;
+    --shap-muted: #52616d;
+    --shap-line: #dce3e9;
+    --shap-risk: #ae3742;
+    box-sizing: border-box;
+    max-width: 1440px;
+    margin: 0 auto;
+    padding: 22px clamp(14px, 3vw, 42px) 36px;
+    background: white;
+    color: var(--shap-ink);
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+.shap-dashboard * { box-sizing: border-box; }
+/* Taipy's raw text spans set overflow: auto inline. */
+.shap-dashboard .taipy-text-raw { overflow: visible !important; }
+.shap-header { padding-bottom: 14px; border-bottom: 1px solid var(--shap-line); }
+.shap-title, .shap-context, .shap-note, .shap-panel-title,
+.shap-card-title, .shap-decision-result { display: block; }
+.shap-title { font-size: clamp(22px, 3vw, 29px); font-weight: 650; line-height: 1.2; margin-bottom: 6px; }
+.shap-note, .shap-context { color: var(--shap-muted); font-size: 15px; line-height: 1.5; }
+.shap-filters, .shap-content { display: grid; }
+.shap-filters {
+    grid-template-columns: minmax(0, 245px) minmax(0, 1fr) auto;
+    align-items: center;
+    gap: 12px;
+    margin: 15px 0 7px;
+}
+.shap-filters > *, .shap-content > * { min-width: 0; }
+.shap-filters .MuiFormControl-root { width: 100%; }
+.shap-filters .MuiInputBase-root, .shap-filters .MuiInputLabel-root { font-size: 14px; }
+.shap-filters .shap-reset { min-height: 39px; color: var(--shap-ink); border: 1px solid #bac5ce; box-shadow: none; background: white; text-transform: none; }
+.shap-filters .shap-reset:hover { background: #edf1f4; }
+.shap-content {
+    grid-template-columns: minmax(0, 276px) minmax(0, 1fr);
+    gap: clamp(18px, 3vw, 40px);
+    align-items: start;
+    max-width: 1190px;
+    padding-top: 22px;
+}
+.shap-decision {
+    border-left: 3px solid #738592;
+    background: #f3f6f7;
+    padding: 17px 15px 18px;
+}
+.shap-card-title { font-size: 19px; font-weight: 700; line-height: 1.4; margin-bottom: 14px; }
+.shap-value {
+    display: block;
+    font-size: clamp(32px, 3.6vw, 46px);
+    font-weight: 700;
+    line-height: 1.25;
+    font-variant-numeric: tabular-nums;
+    white-space: nowrap;
+}
+.shap-decision-label { font-weight: 700; }
+.shap-decision-value { margin-inline-start: .3em; }
+.shap-score .shap-decision-label { display: block; }
+.shap-score { margin-bottom: 12px; }
+.shap-risk { color: var(--shap-risk); }
+.shap-decision-result { font-size: 17px; line-height: 1.5; }
+.shap-decision-result + .shap-decision-result { margin-top: 6px; }
+.shap-section { padding: 19px 0 24px; border-top: 1px solid var(--shap-line); }
+.shap-first { border-top: 0; padding-top: 0; }
+.shap-analysis-title { display: block; font-size: clamp(21px, 2.2vw, 25px); font-weight: 700; line-height: 1.35; margin-bottom: 12px; }
+.shap-group { margin: 4px 0 18px; padding: 14px 16px; border-left: 3px solid #738592; background: #f3f6f7; }
+.shap-group .shap-analysis-title { margin-bottom: 3px; }
+.shap-panel-title { font-size: clamp(18px, 2vw, 21px); font-weight: 650; line-height: 1.35; margin: 0 0 4px; }
+.shap-dashboard .taipy-chart { width: 100%; min-width: 0; border: 0; box-shadow: none; }
+@media (max-width: 860px) {
+    .shap-content { grid-template-columns: minmax(0, 222px) minmax(0, 1fr); gap: 16px; }
+}
+@media (max-width: 730px) {
+    .shap-filters, .shap-content { grid-template-columns: minmax(0, 1fr); }
+    .shap-filters .shap-reset { justify-self: start; }
+}
+@media (max-width: 420px) {
+    .shap-dashboard { padding-inline: 8px; }
+}

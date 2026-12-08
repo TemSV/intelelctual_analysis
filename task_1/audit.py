@@ -6,12 +6,12 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 import pandas as pd
-from soc.data import load, targets
+from task_1.soc.data import load, targets
 
 path = (
     Path(sys.argv[1])
     if len(sys.argv) > 1
-    else Path("iavd_incidents_raw_target.parquet")
+    else Path(__file__).with_name("iavd_incidents_raw_target.parquet")
 )
 d, snapshot = load(path)
 a = d[d.active]
@@ -48,8 +48,7 @@ result = {
     "verdicts": d.verdict.value_counts(dropna=False).to_dict(),
     "targets": targets(d).to_dict(),
 }
-Path("output").mkdir(exist_ok=True)
-Path("output/audit.json").write_text(
-    json.dumps(result, ensure_ascii=False, indent=2), encoding="utf-8"
-)
+output = Path(__file__).resolve().parents[1] / "output/task1/audit.json"
+output.parent.mkdir(parents=True, exist_ok=True)
+output.write_text(json.dumps(result, ensure_ascii=False, indent=2), encoding="utf-8")
 print(json.dumps(result, ensure_ascii=False, indent=2))

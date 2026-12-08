@@ -9,6 +9,8 @@ __pycache__/
 *.py[cod]
 local/
 output/
+/materials/task3/ml/
+/materials/task3/global/
 .env
 .env.*
 !.env.example

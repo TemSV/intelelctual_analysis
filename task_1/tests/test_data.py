@@ -1,6 +1,6 @@
 import unittest
 import pandas as pd
-from soc.data import (
+from task_1.soc.data import (
     FIELDS,
     prepare,
     select,
@@ -10,7 +10,7 @@ from soc.data import (
     created_between,
     date_bounds,
 )
-from soc.charts import (
+from task_1.soc.charts import (
     arrival_chart,
     stacked,
     arrival_counts,

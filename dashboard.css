@@ -1,0 +1,21 @@
+.assignment-navigation {
+    border-bottom: 1px solid #e5e8eb;
+    color: #28333b;
+    font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+.assignment-navigation .taipy-navbar {
+    max-width: 1540px;
+    margin: auto;
+    padding: 6px clamp(4px, 2vw, 30px);
+}
+
+.assignment-navigation .MuiButtonBase-root {
+    color: inherit;
+    text-transform: none;
+}
+
+.assignment-navigation .Mui-selected {
+    color: inherit !important;
+    font-weight: 650;
+}
